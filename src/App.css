@@ -36,3 +36,47 @@ header {
     transform: translateX(-50%);
   }
 }
+
+main {
+  padding-top: 80px;
+  display: grid;
+  grid-template-columns: 316px 316px 316px;
+  grid-template-rows: 186px;
+  gap: 20px;
+  width: 990px;
+  margin: 0 auto;
+  max-width: 90%;
+  
+  .card {
+    width: 316px;
+    height: 184px;
+    background-color: #fff;
+    border-radius: 4px;
+    box-shadow: 0px 0px 4px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    gap: 15px;
+    padding: 24px;
+
+    .emoji {
+      font-size: 48px;
+    }
+
+    .title {
+      font-size: 17px;
+      font-weight: bold;
+      text-decoration: underline;
+    }
+
+    .keywords {
+      font-size: 12px;
+      color: #3F444A;
+    }
+  }
+}
+
+body {
+  background-color: #EDEEF3;
+}
